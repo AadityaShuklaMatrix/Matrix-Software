@@ -1,6 +1,6 @@
 # Matrix Software
 
-A lightweight, responsive coming-soon page for Matrix Software. The site is plain HTML and CSS, with no build step or runtime dependencies.
+A lightweight, responsive product page for Matrix Software. It offers the SmartFetch 1.0.2 Windows installer and displays its SHA-256 checksum. The installer is not digitally signed. The site is plain HTML and CSS, with no build step or runtime dependencies.
 
 ## Run locally
 
